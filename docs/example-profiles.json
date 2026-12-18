@@ -1,0 +1,33 @@
+[
+  {
+    "name": "dev",
+    "entry": "web",
+    "services": [
+      {
+        "name": "api",
+        "cwd": "backend",
+        "program": "go",
+        "args": ["run", "./cmd/api"],
+        "ready": {
+          "type": "http",
+          "port": 8080,
+          "path": "/health",
+          "status": 200
+        },
+        "timeout_secs": 60
+      },
+      {
+        "name": "web",
+        "cwd": "frontend",
+        "program": "pnpm",
+        "args": ["run", "dev"],
+        "depends_on": ["api"],
+        "ready": {
+          "type": "http",
+          "path": "/"
+        },
+        "timeout_secs": 60
+      }
+    ]
+  }
+]

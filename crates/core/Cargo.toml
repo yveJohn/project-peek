@@ -1,0 +1,20 @@
+[package]
+name = "project-peek-core"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true
+project-peek-protocol.workspace = true
+regex.workspace = true
+sha2.workspace = true
+toml = "1"
+url = "2"
+same-file = "1"
+globset = "0.4"
+shlex = "2"
+dunce = "1"
+[dev-dependencies]
+tempfile.workspace = true

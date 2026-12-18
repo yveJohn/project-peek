@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="mint" x1="0" x2="0.38" y1="0" y2="1">
+      <stop stop-color="#acf7d7"/><stop offset="1" stop-color="#53cfaa"/>
+    </linearGradient>
+    <linearGradient id="graphite" x1="0" x2="0.3" y1="0" y2="1">
+      <stop stop-color="#354e49"/><stop offset="1" stop-color="#152925"/>
+    </linearGradient>
+  </defs>
+  <rect x="99" y="117" width="826" height="826" rx="192" fill="#122720" opacity=".1"/>
+  <rect x="100" y="105" width="824" height="824" rx="192" fill="#22886e"/>
+  <rect x="100" y="95" width="824" height="824" rx="192" fill="url(#mint)"/>
+  <rect x="107" y="102" width="810" height="810" rx="185" fill="none" stroke="#e5fff3" stroke-width="7" opacity=".38"/>
+  <rect x="232" y="240" width="560" height="552" rx="98" fill="#ecfff9" opacity=".6"/>
+  <rect x="232" y="228" width="560" height="552" rx="98" fill="url(#graphite)"/>
+  <path d="M300 326Q300 296 330 296H694Q724 296 724 326V386H300Z" fill="#effff8"/>
+  <path d="M300 444H397V712H330Q300 712 300 682Z" fill="#67d1aa"/>
+  <path d="M455 444H724V682Q724 712 694 712H455Z" fill="#a6f7d3"/>
+</svg>

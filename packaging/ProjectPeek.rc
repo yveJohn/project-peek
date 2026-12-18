@@ -1,0 +1,22 @@
+1 ICON "ProjectPeek.ico"
+1 24 "ProjectPeek.manifest"
+1 VERSIONINFO
+FILEVERSION PRODUCT_VERSION
+PRODUCTVERSION PRODUCT_VERSION
+FILEOS 0x40004
+FILETYPE 1
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904b0"
+        BEGIN
+            VALUE "ProductName", "Project Peek"
+            VALUE "FileDescription", "Project Peek"
+            VALUE "OriginalFilename", "project-peek-desktop.exe"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1200
+    END
+END
