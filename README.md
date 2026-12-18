@@ -113,3 +113,7 @@ cargo test --locked --workspace -- --include-ignored
 - [daemon](crates/daemon/src) 负责数据库、目录监听、调度、进程归属核验与恢复。
 - [protocol](crates/protocol/src) 定义版本握手、请求、状态、事件序号及本机通信。
 - [mcp](crates/mcp/src) 提供基于 rmcp 的 stdio 适配器。协议独占 stdout，诊断输出到 stderr。
+
+## 开源许可证
+
+项目一览采用 [MIT 许可证](LICENSE)。第三方依赖遵循各自的许可证。
